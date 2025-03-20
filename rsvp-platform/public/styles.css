@@ -1,0 +1,11 @@
+@config "../tailwind-config.css";
+@import "tailwindcss";
+
+@layer custom {
+  :root {
+    --accent: 145, 104, 94; /* Deep rose gold */
+    --platinum: 227, 230, 230;
+    --silver: 192, 192, 192;
+    --champagne: 247, 237, 226;
+  }
+} 

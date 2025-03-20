@@ -1,0 +1,13 @@
+@theme {
+  colors: {
+    accent: rgb(var(--accent));
+    platinum: rgb(var(--platinum));
+    silver: rgb(var(--silver));
+    champagne: rgb(var(--champagne));
+  }
+  fontFamily: {
+    serif: {
+      value: ['Georgia', 'Cambria', 'Times New Roman', 'Times', 'serif'];
+    }
+  }
+} 

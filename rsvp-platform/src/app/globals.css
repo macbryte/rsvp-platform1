@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-rgb: 255, 255, 255;
+  
+  /* Custom color palette */
+  --accent: 145, 104, 94; /* Deep rose gold */
+  --platinum: 227, 230, 230;
+  --silver: 192, 192, 192;
+  --champagne: 247, 237, 226;
+  --accent-dark: #4f46e5;
+  --accent-light: #a5b4fc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-rgb: 30, 30, 30;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-rgb));
+}
+
+/* Card component */
+.card {
+  background-color: white;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  border: 1px solid rgb(243, 244, 246);
+  border-radius: 0.125rem;
+}
+
+/* Button components */
+.btn-primary {
+  background-color: rgb(var(--accent));
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.125rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition-property: background-color;
+  transition-duration: 200ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-primary:hover {
+  background-color: rgba(var(--accent), 0.9);
+}
+
+.btn-secondary {
+  background-color: white;
+  color: rgb(31, 41, 55);
+  border: 1px solid rgb(229, 231, 235);
+  padding: 0.5rem 1rem;
+  border-radius: 0.125rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition-property: background-color;
+  transition-duration: 200ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-secondary:hover {
+  background-color: rgb(249, 250, 251);
+}
+
+.btn-text {
+  background-color: transparent;
+  color: rgb(31, 41, 55);
+  padding: 0.5rem 1rem;
+  border-radius: 0.125rem;
+  transition-property: background-color;
+  transition-duration: 200ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-text:hover {
+  background-color: rgb(249, 250, 251);
+}
+
+.btn-danger {
+  background-color: rgb(220, 38, 38);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.125rem;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition-property: background-color;
+  transition-duration: 200ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-danger:hover {
+  background-color: rgb(185, 28, 28);
+}
+
+/* Form elements */
+.form-input, 
+.form-select, 
+.form-textarea {
+  border: 1px solid rgb(209, 213, 219);
+  border-radius: 0.125rem;
+  padding: 0.5rem 0.75rem;
+}
+.form-input:focus, 
+.form-select:focus, 
+.form-textarea:focus {
+  outline: none;
+  ring: 1px rgba(var(--accent), 0.5);
+  border-color: rgba(var(--accent), 0.5);
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: rgb(55, 65, 81);
+  margin-bottom: 0.25rem;
+}
+
+.form-helper {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: rgb(107, 114, 128);
+}
+
+/* Badge */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.625rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badge-success {
+  background-color: rgb(209, 250, 229);
+  color: rgb(6, 95, 70);
+}
+
+.badge-warning {
+  background-color: rgb(254, 243, 199);
+  color: rgb(146, 64, 14);
+}
+
+.badge-error {
+  background-color: rgb(254, 226, 226);
+  color: rgb(153, 27, 27);
+}
+
+.badge-info {
+  background-color: rgb(219, 234, 254);
+  color: rgb(30, 64, 175);
+}
+
+/* Animation utilities */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Premium animation */
+.ease-premium {
+  transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Page transitions */
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
